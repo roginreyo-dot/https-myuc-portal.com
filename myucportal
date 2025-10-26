@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Proposal - MyUC Student Portal</title>
+  <style>
+    body {
+      font-family: 'Times New Roman', serif;
+      background-color: #ffffff;
+      color: #000000;
+      margin: 40px auto;
+      max-width: 800px;
+      line-height: 1.6;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    h1 {
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      font-size: 24px;
+    }
+    h2 {
+      margin-top: 30px;
+      font-size: 18px;
+    }
+    p {
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+  <h1>Research Proposal</h1>
+
+  <h2>Title</h2>
+  <p><strong>Adoption, Usability, and Impact of the Student Information Portal (MyUC) at the University of the Cordilleras</strong></p>
+
+  <h2>Background of the Study</h2>
+  <p>The integration of digital technology in higher education has transformed how students access academic information. Universities worldwide have implemented student information systems (SIS) or portals that allow learners to view grades, class schedules, and financial statements online. The University of the Cordilleras (UC) has introduced its own student grade portal, the MyUC application, which provides students with easy access to academic records, attendance, and account details. However, despite the benefits of this innovation, little is known about how UC students perceive and use the portal. Understanding the usability, adoption rate, and overall effectiveness of the MyUC system can help the university identify improvements and enhance student engagement.</p>
+
+  <h2>Statement of the Problem</h2>
+  <p>This study aims to assess the adoption, usability, and impact of the MyUC Student Information Portal among students of the University of the Cordilleras. Specifically, it seeks to answer the following questions:</p>
+  <ul>
+    <li>What is the level of awareness and frequency of use of the MyUC portal among UC students?</li>
+    <li>How do students perceive the usability and accessibility of the MyUC portal?</li>
+    <li>What challenges do students encounter when using the portal?</li>
+    <li>Is there a relationship between portal usage and students’ academic performance?</li>
+    <li>What recommendations can be proposed to improve the portal’s effectiveness and user experience?</li>
+  </ul>
+
+  <h2>Objectives of the Study</h2>
+  <p>The primary objective of this study is to evaluate the effectiveness of the MyUC Student Information Portal in providing academic-related services to students. Specifically, the study aims to:</p>
+  <ul>
+    <li>Measure the adoption and frequency of portal usage among students.</li>
+    <li>Assess the perceived usability and satisfaction level of users.</li>
+    <li>Identify barriers and technical issues that affect portal use.</li>
+    <li>Determine whether frequent portal usage correlates with improved academic outcomes.</li>
+    <li>Propose recommendations to enhance system design, accessibility, and functionality.</li>
+  </ul>
+
+  <h2>Significance of the Study</h2>
+  <p>This research will be beneficial to several stakeholders. For the University of the Cordilleras administration, findings will guide decision-making in improving digital platforms and student services. Students will benefit from enhanced access to academic information and a more efficient communication channel. Faculty and staff can utilize the portal more effectively for monitoring academic progress. Moreover, the study will contribute to the growing body of literature on digital transformation in Philippine higher education.</p>
+
+  <h2>Scope and Delimitation</h2>
+  <p>The study will focus on undergraduate students enrolled at the University of the Cordilleras who actively use or have access to the MyUC Student Information Portal. It will assess factors such as usability, accessibility, and satisfaction. The study will not include other university systems unrelated to student information management. Data will be collected through surveys, interviews, and usage analytics, limited to one academic semester.</p>
+
+  <h2>Methodology</h2>
+  <p>The study will employ a mixed-methods research design. Quantitative data will be collected through an online survey distributed to UC students to measure portal usage frequency, satisfaction, and usability. Qualitative data will be obtained through focus group discussions and interviews to gain insights into students’ experiences and suggestions. Data will be analyzed using descriptive statistics for quantitative responses and thematic analysis for qualitative feedback. Correlation analysis may be conducted to determine the relationship between portal usage and academic performance.</p>
+
+  <h2>Expected Outcome</h2>
+  <p>The study is expected to provide empirical evidence regarding the level of adoption and perceived usability of the MyUC portal. It will identify challenges faced by students and propose actionable recommendations to improve the portal’s functionality and user satisfaction. Ultimately, the research aims to support the university’s goal of enhancing digital learning environments and student engagement through technology.</p>
+</body>
+</html>
